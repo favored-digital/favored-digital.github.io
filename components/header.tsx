@@ -6,9 +6,9 @@ import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
+  { label: "About", href: "/#about" },
+  { label: "Services", href: "/#services" },
+  { label: "Process", href: "/#process" },
 ]
 
 export function Header() {
@@ -35,7 +35,7 @@ export function Header() {
               </Link>
             ))}
             <Button asChild size="sm">
-              <Link href="#contact">Get in Touch</Link>
+              <Link href="/#contact">Get in Touch</Link>
             </Button>
           </nav>
 
@@ -63,7 +63,7 @@ export function Header() {
               </Link>
             ))}
             <Button asChild size="sm" className="w-fit">
-              <Link href="#contact" onClick={() => setMobileMenuOpen(false)}>
+              <Link href="/#contact" onClick={() => setMobileMenuOpen(false)}>
                 Get in Touch
               </Link>
             </Button>

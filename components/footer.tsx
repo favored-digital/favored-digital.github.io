@@ -2,10 +2,10 @@ import Link from "next/link"
 import { Linkedin, Globe } from "lucide-react"
 
 const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Industries", href: "#industries" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Services", href: "/#services" },
+  { label: "Industries", href: "/#industries" },
+  { label: "Contact", href: "/#contact" },
 ]
 
 export function Footer() {
@@ -65,6 +65,20 @@ export function Footer() {
           <p className="text-sm text-muted-foreground">
             &copy; {new Date().getFullYear()} favored.digital. All rights reserved.
           </p>
+          <div className="flex gap-6">
+            <Link
+              href="/revisions"
+              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Request Revisions
+            </Link>
+            <Link
+              href="/edits"
+              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Request Edits
+            </Link>
+          </div>
         </div>
       </div>
     </footer>
