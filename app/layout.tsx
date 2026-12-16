@@ -14,8 +14,23 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'favored.digital | Custom Web Development by Tiana Horn',
-  description: 'Professional custom website development specializing in e-commerce, non-profit, government compliance, and wedding industries. 7+ years of experience crafting digital experiences.',
+  metadataBase: new URL('https://favored.digital'),
+  title: 'Favored Digital | Custom Web Development for Ambitious Brands',
+  description: 'Favored Digital designs, engineers and looks after custom websites for coaches, executives, physicians, event studios and software builders. Remote, worldwide.',
+  openGraph: {
+    type: 'website',
+    siteName: 'Favored Digital',
+    url: '/',
+    title: 'Favored Digital | Custom Web Development for Ambitious Brands',
+    description: 'Custom websites, designed, engineered and looked after from the first sketch to launch, and long after.',
+    images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'Favored Digital: client project posters taped to a wall' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Favored Digital | Custom Web Development for Ambitious Brands',
+    description: 'Custom websites, designed, engineered and looked after from the first sketch to launch, and long after.',
+    images: ['/og.jpg'],
+  },
   icons: {
     icon: [
       {
